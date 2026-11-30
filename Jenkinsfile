@@ -13,7 +13,7 @@ pipeline {
                 echo "Deploying to Dev is successfull"
             }
         }
-        stage ('Deploy to Dev') {
+        stage ('Deploy to Prod') {
             steps {
                 echo "Your change ticket is: ${params.CHANGE_TICKET} is valid"
                 echo "Your ticket is: ${params.Release}"
